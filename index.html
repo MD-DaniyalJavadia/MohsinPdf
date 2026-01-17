@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Yousuf Fareed - Resume</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+    <style>
+        @page {
+            size: A4;
+            margin: 0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f5f5f5;
+            color: #2d2d2d;
+        }
+
+        .resume {
+            width: 210mm;
+            height: 297mm;
+            margin: 0 auto;
+            background: white;
+            display: flex;
+            box-shadow: 0 0 15px rgba(0,0,0,0.15);
+        }
+
+        .left-side {
+            width: 38%;
+            background: #6b5b7e;
+            color: white;
+            padding: 50px 35px;
+        }
+
+        .right-side {
+            width: 62%;
+            background: #f8f6f4;
+            padding: 50px 45px;
+        }
+
+        .profile {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .profile-img {
+            width: 165px;
+            height: 165px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid rgba(255,255,255,0.25);
+            margin-bottom: 20px;
+        }
+
+        .name {
+            font-size: 2.1rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+        }
+
+        .section-title {
+            font-size: 1.15rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            margin: 35px 0 18px;
+            color: white;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: 18px 0;
+            font-size: 0.95rem;
+        }
+
+        .contact-item a {
+            color: white;
+            text-decoration: none;
+            word-break: break-all;
+        }
+
+        /* Right Side */
+        .main-name {
+            font-size: 3.1rem;
+            font-weight: 800;
+            color: #5a4b6e;
+            letter-spacing: 2px;
+            margin-bottom: 50px;
+            line-height: 0.95;
+        }
+
+        .right-section-title {
+            font-size: 1.35rem;
+            color: #5a4b6e;
+            font-weight: 700;
+            margin: 38px 0 16px;
+            position: relative;
+            padding-left: 32px;
+        }
+
+        .right-section-title::before {
+            content: "➤";
+            position: absolute;
+            left: 0;
+            top: 2px;
+            color: #6b5b7e;
+            font-size: 1.6rem;
+        }
+
+        .item {
+            margin-bottom: 22px;
+        }
+
+        .item-title {
+            font-weight: 600;
+            color: #333;
+        }
+
+        .light {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        @media print {
+            body { background: white; }
+            .resume {
+                box-shadow: none;
+                width: 100%;
+                height: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="resume">
+
+    <!-- LEFT SIDE -->
+    <div class="left-side">
+
+        <div class="profile">
+            <img src="profile.jpg" alt="Yousuf Fareed" class="profile-img">
+            <div class="name">YOUSUF FAREED</div>
+        </div>
+
+        <div class="section-title">PROFILE</div>
+        <p style="font-size:0.97rem; line-height:1.45; opacity:0.92;">
+            I consider myself a responsible and orderly person.<br><br>
+            Seeking a challenging role where I can leverage my skills to contribute to the company's success.
+        </p>
+
+        <div class="section-title">CONTACT ME</div>
+
+        <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <span>0321 1254889</span>
+        </div>
+
+        <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>Yousufraj21@gmail.com</span>
+        </div>
+
+        <div class="contact-item">
+            <i class="fas fa-globe"></i>
+            <a href="https://yousuf-three.vercel.app/" target="_blank">
+                your-portfolio-link.com
+            </a>
+        </div>
+
+        <div class="contact-item">
+            <i class="fas fa-location-dot"></i>
+            <span>Badrunia Building, Gazarabad Hoti Market, Karachi</span>
+        </div>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="right-side">
+
+        <h1 class="main-name">YOUSUF<br>FAREED</h1>
+
+        <div class="right-section-title">EDUCATION</div>
+        <div class="item">
+            <div class="item-title">Matriculation</div>
+            <div class="light">MH School • 2020 – 2022</div>
+        </div>
+        <div class="item">
+            <div class="item-title">Intermediate</div>
+            <div class="light">SM College • 2022 – 2024</div>
+        </div>
+
+        <div class="right-section-title">LANGUAGES</div>
+        <div class="light" style="margin-left:32px; line-height:1.8;">
+            English<br>
+            Urdu
+        </div>
+
+        <div class="right-section-title">COMPUTER SKILLS</div>
+        <div class="light" style="margin-left:32px; line-height:1.8;">
+            Web Developer<br>
+            UI / UX Design<br>
+            C.I.T
+        </div>
+
+        <div class="right-section-title">WORK EXPERIENCE</div>
+        <div class="item">
+            <div class="item-title">WADA</div>
+            <div class="light">Calling Agent • 9 Months</div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
