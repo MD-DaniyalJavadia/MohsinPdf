@@ -1,230 +1,412 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>Yousuf Fareed - Resume</title>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Yousuf Fareed – Resume</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
 
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  body {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 10.5pt;
+    color: #000;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    padding: 30px 10px;
+  }
 
-    <style>
-        @page {
-            size: A4;
-            margin: 0;
-        }
+  .page {
+    width: 8.5in;
+    min-height: 11in;
+    padding: 0.6in 0.7in;
+    background: #fff;
+    box-shadow: 0 0 20px rgba(0,0,0,0.12);
+  }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+  /* ── HEADER ── */
+  .header {
+    text-align: center;
+    margin-bottom: 6px;
+  }
 
-        body {
-            font-family: 'Segoe UI', Arial, sans-serif;
-            background: #f5f5f5;
-            color: #2d2d2d;
-        }
+  .header h1 {
+    font-size: 22pt;
+    font-weight: bold;
+    letter-spacing: 0.02em;
+    margin-bottom: 5px;
+  }
 
-        .resume {
-            width: 210mm;
-            height: 297mm;
-            margin: 0 auto;
-            background: white;
-            display: flex;
-            box-shadow: 0 0 15px rgba(0,0,0,0.15);
-        }
+  .header .contact-line {
+    font-size: 9.5pt;
+    color: #222;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0 4px;
+  }
 
-        .left-side {
-            width: 38%;
-            background: #6b5b7e;
-            color: white;
-            padding: 50px 35px;
-        }
+  .header .contact-line span { white-space: nowrap; }
+  .header .contact-line .sep { color: #555; }
 
-        .right-side {
-            width: 62%;
-            background: #f8f6f4;
-            padding: 50px 45px;
-        }
+  .header .contact-line a {
+    color: #000;
+    text-decoration: none;
+  }
 
-        .profile {
-            text-align: center;
-            margin-bottom: 40px;
-        }
+  .header .contact-line a:hover { text-decoration: underline; }
 
-        .profile-img {
-            width: 165px;
-            height: 165px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 5px solid rgba(255,255,255,0.25);
-            margin-bottom: 20px;
-        }
+  /* ── DIVIDER ── */
+  hr {
+    border: none;
+    border-top: 1px solid #000;
+    margin: 7px 0;
+  }
 
-        .name {
-            font-size: 2.1rem;
-            font-weight: 700;
-            letter-spacing: 1.5px;
-        }
+  hr.thick {
+    border-top: 1.5px solid #000;
+    margin: 5px 0 8px 0;
+  }
 
-        .section-title {
-            font-size: 1.15rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 1.2px;
-            margin: 35px 0 18px;
-            color: white;
-        }
+  /* ── SECTION ── */
+  .section { margin-bottom: 12px; }
 
-        .contact-item {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            margin: 18px 0;
-            font-size: 0.95rem;
-        }
+  .section-title {
+    font-size: 10.5pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 4px;
+  }
 
-        .contact-item a {
-            color: white;
-            text-decoration: none;
-            word-break: break-all;
-        }
+  /* ── SUMMARY ── */
+  .summary p {
+    font-size: 10pt;
+    line-height: 1.55;
+    text-align: justify;
+  }
 
-        /* Right Side */
-        .main-name {
-            font-size: 3.1rem;
-            font-weight: 800;
-            color: #5a4b6e;
-            letter-spacing: 2px;
-            margin-bottom: 50px;
-            line-height: 0.95;
-        }
+  /* ── SKILLS ── */
+  .skills-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 10pt;
+  }
 
-        .right-section-title {
-            font-size: 1.35rem;
-            color: #5a4b6e;
-            font-weight: 700;
-            margin: 38px 0 16px;
-            position: relative;
-            padding-left: 32px;
-        }
+  .skills-table tr td {
+    padding: 1.5px 0;
+    vertical-align: top;
+  }
 
-        .right-section-title::before {
-            content: "➤";
-            position: absolute;
-            left: 0;
-            top: 2px;
-            color: #6b5b7e;
-            font-size: 1.6rem;
-        }
+  .skills-table tr td:first-child {
+    font-weight: bold;
+    width: 110px;
+    white-space: nowrap;
+  }
 
-        .item {
-            margin-bottom: 22px;
-        }
+  /* ── EXPERIENCE ── */
+  .exp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+  }
 
-        .item-title {
-            font-weight: 600;
-            color: #333;
-        }
+  .exp-left { display: flex; flex-direction: column; gap: 1px; }
 
-        .light {
-            color: #666;
-            font-size: 0.95rem;
-        }
+  .exp-title {
+    font-weight: bold;
+    font-size: 10.5pt;
+  }
 
-        @media print {
-            body { background: white; }
-            .resume {
-                box-shadow: none;
-                width: 100%;
-                height: 100%;
-            }
-        }
-    </style>
+  .exp-company {
+    font-size: 10pt;
+    font-style: italic;
+  }
+
+  .exp-date {
+    font-size: 10pt;
+    white-space: nowrap;
+    font-style: italic;
+  }
+
+  .exp-location {
+    font-size: 10pt;
+    font-style: italic;
+    text-align: right;
+  }
+
+  .exp-meta {
+    text-align: right;
+  }
+
+  ul.bullets {
+    list-style: disc;
+    margin-left: 20px;
+    margin-top: 5px;
+  }
+
+  ul.bullets li {
+    font-size: 10pt;
+    line-height: 1.55;
+    margin-bottom: 2px;
+  }
+
+  /* ── PROJECTS ── */
+  .project-block { margin-bottom: 10px; }
+
+  .project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+
+  .project-name {
+    font-weight: bold;
+    font-size: 10.5pt;
+  }
+
+  .project-stack {
+    font-size: 10pt;
+    font-style: italic;
+  }
+
+  /* ── EDUCATION ── */
+  .edu-block { margin-bottom: 8px; }
+
+  .edu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+
+  .edu-degree {
+    font-weight: bold;
+    font-size: 10.5pt;
+  }
+
+  .edu-date {
+    font-size: 10pt;
+    font-style: italic;
+    white-space: nowrap;
+  }
+
+  .edu-school {
+    font-size: 10pt;
+    font-style: italic;
+  }
+
+  /* ── CERTIFICATIONS ── */
+  .cert-list { margin-left: 20px; list-style: disc; }
+  .cert-list li {
+    font-size: 10pt;
+    line-height: 1.55;
+    margin-bottom: 2px;
+  }
+
+  @media print {
+    body { padding: 0; }
+    .page { box-shadow: none; }
+  }
+</style>
 </head>
-
 <body>
+<div class="page">
 
-<div class="resume">
-
-    <!-- LEFT SIDE -->
-    <div class="left-side">
-
-        <div class="profile">
-            <img src="profile.jpg" alt="Yousuf Fareed" class="profile-img">
-            <div class="name">YOUSUF FAREED</div>
-        </div>
-
-        <div class="section-title">PROFILE</div>
-        <p style="font-size:0.97rem; line-height:1.45; opacity:0.92;">
-            I consider myself a responsible and orderly person.<br><br>
-            Seeking a challenging role where I can leverage my skills to contribute to the company's success.
-        </p>
-
-        <div class="section-title">CONTACT ME</div>
-
-        <div class="contact-item">
-            <i class="fas fa-phone"></i>
-            <span>0321 1254889</span>
-        </div>
-
-        <div class="contact-item">
-            <i class="fas fa-envelope"></i>
-            <span>Yousufraj21@gmail.com</span>
-        </div>
-
-        <div class="contact-item">
-            <i class="fas fa-globe"></i>
-            <a href="https://yousuf-three.vercel.app/" target="_blank">
-                your-portfolio-link.com
-            </a>
-        </div>
-
-        <div class="contact-item">
-            <i class="fas fa-location-dot"></i>
-            <span>Badrunia Building, Gazarabad Hoti Market, Karachi</span>
-        </div>
-
+  <!-- HEADER -->
+  <div class="header">
+    <h1>Yousuf Fareed</h1>
+    <div class="contact-line">
+      <span>0321 1254889</span>
+      <span class="sep">·</span>
+      <span><a href="mailto:Yousufraj21@gmail.com">Yousufraj21@gmail.com</a></span>
+      <span class="sep">·</span>
+      <span><a href="https://yousuf-three.vercel.app/" target="_blank">https://yousuf-three.vercel.app/</a></span>
     </div>
-
-    <!-- RIGHT SIDE -->
-    <div class="right-side">
-
-        <h1 class="main-name">YOUSUF<br>FAREED</h1>
-
-        <div class="right-section-title">EDUCATION</div>
-        <div class="item">
-            <div class="item-title">Matriculation</div>
-            <div class="light">MH School • 2020 – 2022</div>
-        </div>
-        <div class="item">
-            <div class="item-title">Intermediate</div>
-            <div class="light">SM College • 2022 – 2024</div>
-        </div>
-
-        <div class="right-section-title">LANGUAGES</div>
-        <div class="light" style="margin-left:32px; line-height:1.8;">
-            English<br>
-            Urdu
-        </div>
-
-        <div class="right-section-title">COMPUTER SKILLS</div>
-        <div class="light" style="margin-left:32px; line-height:1.8;">
-            Web Developer<br>
-            UI / UX Design<br>
-            C.I.T
-        </div>
-
-        <div class="right-section-title">WORK EXPERIENCE</div>
-        <div class="item">
-            <div class="item-title">WADA</div>
-            <div class="light">Calling Agent • 9 Months</div>
-        </div>
-
+    <div class="contact-line" style="margin-top:2px;">
+      <span>Karachi, Pakistan</span>
     </div>
+  </div>
+
+  <hr class="thick"/>
+
+  <!-- SUMMARY -->
+  <div class="section summary">
+    <div class="section-title">Summary</div>
+    <hr/>
+    <p>Full Stack Web Developer with expertise in MERN, React (Vite), HTML, CSS, JavaScript, PHP/Laravel, C#, ASP.NET Core MVC, Node.js, and SQL/MongoDB. Experienced in building scalable web and mobile applications, supported by strong UI/UX design skills using Figma and Canva. Also skilled in office automation and workflow optimization. Focused on delivering intuitive, high-quality digital solutions.</p>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="section">
+    <div class="section-title">Skills</div>
+    <hr/>
+    <table class="skills-table">
+      <tr>
+        <td><strong>Frameworks:</strong></td>
+        <td>ASP.NET Core MVC, Laravel, Angular, React (Vite), MERN</td>
+      </tr>
+      <tr>
+        <td><strong>Languages:</strong></td>
+        <td>PHP, C#, Dart, JavaScript, HTML, CSS, R Programming</td>
+      </tr>
+      <tr>
+        <td><strong>Databases:</strong></td>
+        <td>MySQL, SQL Server, MongoDB, Firebase</td>
+      </tr>
+      <tr>
+        <td><strong>Tools:</strong></td>
+        <td>Git, Figma, Crystal Reports, Canva, Swagger</td>
+      </tr>
+    </table>
+  </div>
+<!-- EXPERIENCE -->
+<div class="section">
+  <div class="section-title">Experience</div>
+  <hr/>
+
+  <br/>
+
+  <div class="exp-header">
+    <div class="exp-left">
+      <span class="exp-title">Data Entry Operator</span>
+      <span class="exp-company">Pak Traders (Pvt.) Ltd.</span>
+    </div>
+    <div class="exp-meta">
+      <div class="exp-date">January 2023 – September 2024</div>
+      <div class="exp-location">Karachi, Pakistan</div>
+    </div>
+  </div>
+  <ul class="bullets">
+    <li>Entered and maintained daily purchase, sales, and expense records in Microsoft Excel with high accuracy and consistency.</li>
+    <li>Prepared and issued customer invoices, delivery challans, and monthly sales reports for management review.</li>
+    <li>Coordinated with accounts staff to reconcile supplier payments and maintained organized filing of all financial documents.</li>
+  </ul>
+
+  <br/>
+
+  <div class="exp-header">
+    <div class="exp-left">
+      <span class="exp-title">Data Entry &amp; Billing Assistant</span>
+      <span class="exp-company">Hafiz Mobile Accessories - Mobile Accessories  </span>
+    </div>
+    <div class="exp-meta">
+      <div class="exp-date">June 2022 – December 2022</div>
+      <div class="exp-location">Karachi, Pakistan</div>
+    </div>
+  </div>
+  <ul class="bullets">
+    <li>Managed daily stock entry, product pricing updates, and inventory records to ensure accurate store ledger maintenance.</li>
+    <li>Generated customer bills and purchase receipts manually and via computer, maintaining error-free billing records.</li>
+    <li>Assisted in end-of-day cash reconciliation and prepared weekly summaries of sales and expenses for the owner.</li>
+  </ul>
+<br/>
+
+  <div class="exp-header">
+    <div class="exp-left">
+      <span class="exp-title">Customer Support Representative</span>
+      <span class="exp-company">Connect Call Center</span>
+    </div>
+    <div class="exp-meta">
+      <div class="exp-date">March 2022 – May 2022</div>
+      <div class="exp-location">Karachi, Pakistan</div>
+    </div>
+  </div>
+  <ul class="bullets">
+    <li>Handled inbound and outbound customer calls, resolving queries and complaints in a timely and professional manner.</li>
+    <li>Maintained call logs and updated customer records accurately in the CRM system after every interaction.</li>
+    <li>Consistently met daily call targets and received positive customer feedback for communication and problem-solving skills.</li>
+  </ul>
+</div>
+<!-- DEVELOPMENT JOURNEY -->
+<div class="section">
+  <div class="section-title">Development Journey</div>
+  <hr/>
+
+  <div class="project-block">
+    <div class="project-header">
+      <span class="project-name">Nail Art</span>
+      <span class="project-stack">– HTML | CSS</span>
+    </div>
+    <ul class="bullets">
+      <li>Built a responsive gallery-style website showcasing nail art designs with clean layout, organized design categories, and mobile-friendly styling.</li>
+    </ul>
+  </div>
+
+  <div class="project-block">
+    <div class="project-header">
+      <span class="project-name">Movie API React App</span>
+      <span class="project-stack">– React | Vite | Movie API</span>
+    </div>
+    <ul class="bullets">
+      <li>Developed a React application fetching live movie data from an external API, featuring real-time search functionality and a toggleable dark/light mode for enhanced user experience.</li>
+    </ul>
+  </div>
+
+  <div class="project-block">
+    <div class="project-header">
+      <span class="project-name">Netflix Clone</span>
+      <span class="project-stack">– HTML | CSS</span>
+    </div>
+    <ul class="bullets">
+      <li>Designed a Netflix-inspired responsive layout replicating the homepage UI with a styled header, categorized movie sections, and a fully structured footer.</li>
+    </ul>
+  </div>
+
+  <div class="project-block">
+    <div class="project-header">
+      <span class="project-name">National Park Explorer</span>
+      <span class="project-stack">– HTML | CSS</span>
+    </div>
+    <ul class="bullets">
+      <li>Created a responsive informational website highlighting national parks with visually rich sections including park overviews, image galleries, visitor tips, and a contact/inquiry form.</li>
+    </ul>
+  </div>
 
 </div>
+  <!-- EDUCATION -->
+  <div class="section">
+    <div class="section-title">Education</div>
+    <hr/>
 
+    <div class="edu-block">
+      <div class="edu-header">
+        <span class="edu-degree">ADSE (Software Engineering) Diploma</span>
+        <span class="edu-date">2023 – 2026 (In Progress)</span>
+      </div>
+      <div class="edu-school">Aptech Computer Education, Garden, Karachi</div>
+    </div>
+
+    <div class="edu-block">
+      <div class="edu-header">
+        <span class="edu-degree">Intermediate in Commerce</span>
+        <span class="edu-date">2023</span>
+      </div>
+      <div class="edu-school">SM College,Karachi</div>
+    </div>
+
+    <div class="edu-block">
+      <div class="edu-header">
+        <span class="edu-degree">Matriculation in Computer Science</span>
+        <span class="edu-date">2021</span>
+      </div>
+      <div class="edu-school">MH School, Karachi</div>
+    </div>
+  </div>
+
+  <!-- CERTIFICATIONS -->
+  <div class="section">
+    <div class="section-title">Certifications</div>
+    <hr/>
+    <ul class="cert-list">
+      <li>ADSE – Advance Diploma in Software Engineering (In Progress)</li>
+      <li>TestDome SQL Server Certification – December 2024</li>
+      <li>ITRONIX Solutions SQL Server Training – December 2024</li>
+      <li>Google Soft Skills Program – December 2024</li>
+    </ul>
+  </div>
+
+</div>
 </body>
 </html>
